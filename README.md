@@ -30,15 +30,7 @@
 
 ## 🏗️ Projects
 
-### 🧠 Agentic AI for Personalized Course Pathways
-
-* Generates personalized learning paths
-* Includes:
-
-  * Skill graph visualization (Plotly)
-  * Diagnostic tests (Beginner → Expert)
-  * Quiz generation
-  * Downloadable roadmap
+### will be added in a few months
 
 ---
 
